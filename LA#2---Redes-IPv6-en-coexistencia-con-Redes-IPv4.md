@@ -92,17 +92,14 @@ en conclusión EIGRP es un protocolo de enrutamiento avanzado que ofrece una con
 ### **_¿Qué  servicio(s)de  migración  se  debe(n)implementar  para  permitir  el  acceso al  servidor  Webinstalado en el DMZ configuradocompletamente en IPv6?_**
 
 
+# **_DESAFIO_**
 
-
+En este laboratorio se fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, los temas vistos el corte pasado de este semestre y los temas vistos en este corte, también fue necesario retomar e investigar sobre IPv6, métodos de migración y sobre los protocolos dinámicos OSPF y EIGRP, pero en lo que más tiempo nos tomó al momento de realizar este laboratorio fue construir una red empresarial basada en IPv4 e IPv6 utilizando subnetting. 
 
 
 # **_CONCLUSIÓN_**
 
-
-
-# **_DESAFIO_**
-
-En este laboratorio se fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, los temas vistos el corte pasado de este semestre y los temas vistos en este corte, también fue necesario retomar e investigar sobre IPv6, métodos de migración y sobre los protocolos dinámicos OSPF y EIGRP, pero en lo que más tiempo nos tomó al momento de realizar este laboratorio fue construir una red empresarial basada en IPv4 e IPv6 utilizando subnetting. 
+En el laboratorio se llegó a la conclusión de que uno de los retos fue retomar, repasar y aprender más sobre los temas vistos en comunicación de redes del semestre pasado y los temas vistos en lo que llevamos de este semestre, además nos dimos cuenta de que realizar este tipo de laboratorios nos ayuda para afianzar nuestros conocimientos y empezar a utilizar los temas como tunnel, IPv6, protocolos dinámicos, entre otros. Por último nos enfrentamos a nuevos retos y mirar la solución de diferentes problemas que aún no se habían visto.
 
 # **_REFERENCIAS_**
 
