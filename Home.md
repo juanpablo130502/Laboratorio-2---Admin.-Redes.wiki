@@ -20,7 +20,21 @@ Para la ejecución del segundo laboratorio de administración de redes fue neces
 
 ![image](https://user-images.githubusercontent.com/78219039/230661471-985ad672-f010-482a-9c80-436d3b19a5ee.png)
 
+## **_Síntesis de la metodología seguida para el montaje_**
+
 En esta topología es posible encontrar una DMZ con dos servidores, un espacio WAN en IPv4 por las cuales se pueden conectar las 2 intranets de la topología y por último se puede visualizar dos intranets  IPv6.
+
+## **_Configuración y verificación de la topología_**
+
+Para la realización de este laboratorio es necesario agregar todos los componentes solicitados en la guia del laboratorio 2 Cisco Packet Tracer.
+Dentro de la aplicaión empleamos los siguientes componentes:
+
+* 8 PCs
+* 6 Routers (2811 - con tarjetas  WIC-2T)
+* 6 Switches (2960)
+* Multilayer switch (3650)
+* 3 Servidores
+
 
 # **_PREGUNTAS DEL LABORATORIO_**
 
