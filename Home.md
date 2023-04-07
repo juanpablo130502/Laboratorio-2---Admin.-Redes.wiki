@@ -50,12 +50,42 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 ### **_¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)y/o rutas estáticasy redistribución entre protocolos?_**
 
-Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 y EIGRP.
+Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 y EIGRP. A continuación se va a presentar las ventajas de cada uno de los protocolos mencionados anteriormente:
 
 ### _OSPFv2:_
+OSPFv2 (Open Shortest Path First version 2) es un protocolo de enrutamiento de estado de enlace que ofrece muchas ventajas sobre otros protocolos de enrutamiento, como RIP o EIGRP. Algunas de las ventajas más destacadas de OSPFv2 incluyen:
 
+* Convergencia rápida: OSPFv2 utiliza un algoritmo de cálculo de rutas eficiente que minimiza el tiempo necesario para que la red se adapte a los cambios en la topología. Esto significa que la red puede recuperarse rápidamente de fallas o cambios en los enlaces.
+
+* Escalabilidad: OSPFv2 puede manejar redes grandes y complejas, gracias a su capacidad para dividir la red en áreas separadas y usar resúmenes de ruta para reducir la cantidad de información de enrutamiento que se necesita para cada router.
+
+* Flexibilidad: OSPFv2 ofrece una gran cantidad de opciones de configuración y ajuste, lo que permite a los administradores de red optimizar el protocolo para adaptarse a las necesidades específicas de su red.
+
+* Reducción de tráfico de red: OSPFv2 minimiza la cantidad de información de enrutamiento que se intercambia en la red al utilizar la difusión selectiva en lugar de la difusión de toda la red. Esto reduce el tráfico de red y mejora el rendimiento general de la red.
+
+* Seguridad: OSPFv2 ofrece opciones de autenticación para proteger la red de enrutamiento de posibles ataques de spoofing o de inyección de rutas falsas.
+
+* Soporte para IPv6: OSPFv2 es compatible con IPv6, lo que lo hace una buena opción para redes que están migrando a IPv6.
 
 ### _EIGRP:_ 
+EIGRP (Enhanced Interior Gateway Routing Protocol) es un protocolo de enrutamiento avanzado desarrollado por Cisco Systems que ofrece una serie de ventajas sobre otros protocolos de enrutamiento. Algunas de las principales ventajas de EIGRP son:
+
+* Convergencia rápida: EIGRP utiliza una técnica de difusión de paquetes parciales para reducir la cantidad de información de enrutamiento que se transmite a través de la red, lo que resulta en una convergencia más rápida en comparación con otros protocolos de enrutamiento.
+
+* Escalabilidad: EIGRP es altamente escalable y puede manejar redes grandes y complejas sin sacrificar el rendimiento. También admite la segmentación de la red en múltiples dominios de enrutamiento.
+
+* Ancho de banda eficiente: EIGRP utiliza técnicas avanzadas de enrutamiento y optimización de enlaces para minimizar el uso del ancho de banda de la red.
+
+* Soporte de múltiples protocolos: EIGRP admite múltiples protocolos de capa 3, incluidos IPv4, IPv6, IPX y AppleTalk.
+
+* Tolerancia a fallos: EIGRP es capaz de detectar rápidamente y recuperarse de fallas en la red.
+
+* Fácil configuración: EIGRP es fácil de configurar y administrar, lo que lo hace una buena opción para redes de mediano a gran tamaño.
+
+
+en conclusión EIGRP es un protocolo de enrutamiento avanzado que ofrece una convergencia rápida, escalabilidad, eficiencia de ancho de banda, soporte para múltiples protocolos y tolerancia a fallos. También es fácil de configurar y administrar, lo que lo hace una buena opción para redes empresariales de mediano a gran tamaño y OSPFv2 es un protocolo de enrutamiento robusto, escalable y flexible que puede manejar redes grandes y complejas con rapidez y eficiencia.
+
+
 
 
 
@@ -75,3 +105,13 @@ Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 y EIG
 En este laboratorio se fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, los temas vistos el corte pasado de este semestre y los temas vistos en este corte, también fue necesario retomar e investigar sobre IPv6, métodos de migración y sobre los protocolos dinámicos OSPF y EIGRP, pero en lo que más tiempo nos tomó al momento de realizar este laboratorio fue construir una red empresarial basada en IPv4 e IPv6 utilizando subnetting. 
 
 # **_REFERENCIAS_**
+
+* https://www.ciscopress.com/articles/article.asp?p=3004580&seqNum=5
+
+* https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipv6_basic/configuration/15-mt/ip6b-15-mt-book/ip6-add-basic-conn.html
+
+* https://content.cisco.com/chapter.sjs?uri=/searchable/chapter/content/en/us/td/docs/ios-xml/ios/interface/configuration/xe-3s/ir-xe-3s-book/ir-impl-tun-xe.html.xml
+
+* https://www.youtube.com/watch?v=474pi7GAD-o
+
+
