@@ -63,12 +63,12 @@ OSPFv2 (Open Shortest Path First version 2) es un protocolo de enrutamiento de e
 
 * Reducción de tráfico de red: OSPFv2 minimiza la cantidad de información de enrutamiento que se intercambia en la red al utilizar la difusión selectiva en lugar de la difusión de toda la red. Esto reduce el tráfico de red y mejora el rendimiento general de la red.
 
-* Seguridad: OSPFv2 ofrece opciones de autenticación para proteger la red de enrutamiento de posibles ataques de spoofing o de inyección de rutas falsas.
+* Seguridad: OSPFv2 ofrece opciones de autenticación para proteger la red de enrutamiento de posibles ataques.
 
 * Soporte para IPv6: OSPFv2 es compatible con IPv6, lo que lo hace una buena opción para redes que están migrando a IPv6.
 
 ### _EIGRP:_ 
-EIGRP (Enhanced Interior Gateway Routing Protocol) es un protocolo de enrutamiento avanzado desarrollado por Cisco Systems que ofrece una serie de ventajas sobre otros protocolos de enrutamiento. Algunas de las principales ventajas de EIGRP son:
+EIGRP (Enhanced Interior Gateway Routing Protocol) es un protocolo de enrutamiento avanzado que ofrece una serie de ventajas sobre otros protocolos de enrutamiento. Algunas de las principales ventajas de EIGRP son:
 
 * Convergencia rápida: EIGRP utiliza una técnica de difusión de paquetes parciales para reducir la cantidad de información de enrutamiento que se transmite a través de la red, lo que resulta en una convergencia más rápida en comparación con otros protocolos de enrutamiento.
 
@@ -76,7 +76,7 @@ EIGRP (Enhanced Interior Gateway Routing Protocol) es un protocolo de enrutamien
 
 * Ancho de banda eficiente: EIGRP utiliza técnicas avanzadas de enrutamiento y optimización de enlaces para minimizar el uso del ancho de banda de la red.
 
-* Soporte de múltiples protocolos: EIGRP admite múltiples protocolos de capa 3, incluidos IPv4, IPv6, IPX y AppleTalk.
+* Soporte de múltiples protocolos: EIGRP admite múltiples protocolos de capa 3, incluidos IPv4 y IPv6.
 
 * Tolerancia a fallos: EIGRP es capaz de detectar rápidamente y recuperarse de fallas en la red.
 
