@@ -40,6 +40,30 @@ Fue imprescendible realizar la configuración básica de todos los componentes m
 
 # **_PREGUNTAS DEL LABORATORIO_**
 
+### **_¿Qué  método(s)de  asignación  se  debe(n)  configurar?¿En  qué  terminales  se  deben  configurar  los servicios requeridos?_**
+
+
+
+### **_ ¿Dónde se deben ubicar los ACLs?_**
+
+
+
+### **_¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)y/o rutas estáticasy redistribución entre protocolos?_**
+
+Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 e EIGRP.
+
+### _OSPFv2:_
+
+
+### _EIGRP:_ 
+
+
+
+### **_ ¿Qué  servicio(s)de  migración  se  debe(n)implementar  para  permitir  el  acceso al  servidor  Webinstalado en el DMZ configuradocompletamente en IPv6? _**
+
+
+
+
 
 
 # **_CONCLUSIÓN_**
