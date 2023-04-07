@@ -44,7 +44,7 @@ Fue imprescendible realizar la configuración básica de todos los componentes m
 
 
 
-### **_ ¿Dónde se deben ubicar los ACLs?_**
+### **_¿Dónde se deben ubicar los ACLs?_**
 
 
 
@@ -59,7 +59,7 @@ Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 e EIG
 
 
 
-### **_ ¿Qué  servicio(s)de  migración  se  debe(n)implementar  para  permitir  el  acceso al  servidor  Webinstalado en el DMZ configuradocompletamente en IPv6? _**
+### **_¿Qué  servicio(s)de  migración  se  debe(n)implementar  para  permitir  el  acceso al  servidor  Webinstalado en el DMZ configuradocompletamente en IPv6?_**
 
 
 
