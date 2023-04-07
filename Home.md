@@ -35,6 +35,8 @@ Dentro de la aplicaión empleamos los siguientes componentes:
 * Multilayer switch (3650)
 * 3 Servidores
 
+Fue imprescendible realizar la configuración básica de todos los componentes mencionados anteriormente teniendo como referente los conocimientos previos, pero para la configuración del multilayer switch fue necesario buscar información sobre este procedimiento.
+
 
 # **_PREGUNTAS DEL LABORATORIO_**
 
