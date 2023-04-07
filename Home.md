@@ -26,8 +26,8 @@ En esta topología es posible encontrar una DMZ con dos servidores, un espacio W
 
 ## **_Configuración y verificación de la topología_**
 
-Para la realización de este laboratorio es necesario agregar todos los componentes solicitados en la guia del laboratorio 2 Cisco Packet Tracer.
-Dentro de la aplicaión empleamos los siguientes componentes:
+Para la realización de este laboratorio es necesario agregar todos los componentes solicitados en la guía del laboratorio 2 Cisco Packet Tracer.
+Dentro de la aplicación empleamos los siguientes componentes:
 
 * 8 PCs
 * 6 Routers (2811 - con tarjetas  WIC-2T)
@@ -35,7 +35,7 @@ Dentro de la aplicaión empleamos los siguientes componentes:
 * Multilayer switch (3650)
 * 3 Servidores
 
-Fue imprescendible realizar la configuración básica de todos los componentes mencionados anteriormente teniendo como referente los conocimientos previos, pero para la configuración del multilayer switch fue necesario buscar información sobre este procedimiento.
+Fue imprescindible realizar la configuración básica de todos los componentes mencionados anteriormente, teniendo como referente los conocimientos previos, pero para la configuración del multilayer switch fue necesario buscar información sobre este procedimiento.
 
 
 # **_PREGUNTAS DEL LABORATORIO_**
@@ -50,7 +50,7 @@ Fue imprescendible realizar la configuración básica de todos los componentes m
 
 ### **_¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)y/o rutas estáticasy redistribución entre protocolos?_**
 
-Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 e EIGRP.
+Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 y EIGRP.
 
 ### _OSPFv2:_
 
@@ -72,6 +72,6 @@ Los protocolos de enrrutamiento dinámico más usuados en IPv4 son: OSPFv2 e EIG
 
 # **_DESAFIO_**
 
-
+En este laboratorio se fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, los temas vistos el corte pasado de este semestre y los temas vistos en este corte, también fue necesario retomar e investigar sobre IPv6, métodos de migración y sobre los protocolos dinámicos OSPF y EIGRP, pero en lo que más tiempo nos tomó al momento de realizar este laboratorio fue construir una red empresarial basada en IPv4 e IPv6 utilizando subnetting. 
 
 # **_REFERENCIAS_**
