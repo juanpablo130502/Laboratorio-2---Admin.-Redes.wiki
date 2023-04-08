@@ -46,7 +46,9 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 ### **_¿Dónde se deben ubicar los ACLs?_**
 
-
+Las access list nos facilitan la opción de manejar la entrada o denegar el permiso de acceso a un protocolo, redes o paquetes, esto se puede ver reflejado en dos tipos de comunicación: INBOUND y OUTBOUND.
+El INBOUND es cuando entran desde fuera de las interfaces que están designadas como inside y se deben procesar antes de ser enrrutadas.
+En el OUTBOUND se mandan paquetes desde una interfaz seleccionada como inside a una outside y se enrutan antes de ser procesadas.
 
 ### **_¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)y/o rutas estáticasy redistribución entre protocolos?_**
 
