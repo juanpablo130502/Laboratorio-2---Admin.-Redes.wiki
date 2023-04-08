@@ -90,7 +90,9 @@ en conclusión EIGRP es un protocolo de enrutamiento avanzado que ofrece una con
 
 
 ### **_¿Qué  servicio(s)de  migración  se  debe(n)implementar  para  permitir  el  acceso al  servidor  Webinstalado en el DMZ configuradocompletamente en IPv6?_**
+Se requiere la implementación de servicios de migración para permitir el acceso al servidor web IPv6 desde las intranets de Bogotá y Madrid. La implementación de Dual Stack, que permite que la red transporte paquetes tanto en IPv4 como en IPv6, es la solución más sugerida. La tunelización o la configuración de un proxy IPv6 se pueden usar como planes de respaldo si esto no es posible. En cualquier escenario, la red IPv4 tiene acceso garantizado al servidor web IPv6. A continuación se expande más cada una de ellas:
 
+*Dual Stack:* Esta es la solución más sencilla y eficiente, ya que permite la implementación de paquetes IPv4 e IPv6 en la red al mismo tiempo. Al implementar Dual Stack en los routers y dispositivos de red de ambas intranets, los usuarios podrían acceder al servidor web IPv6 utilizando sus direcciones IPv6.
 
 # **_DESAFIO_**
 
