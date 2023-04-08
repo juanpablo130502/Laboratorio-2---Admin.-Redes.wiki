@@ -94,6 +94,10 @@ Se requiere la implementación de servicios de migración para permitir el acces
 
 **Dual Stack:** Esta es la solución más sencilla y eficiente, ya que permite la implementación de paquetes IPv4 e IPv6 en la red al mismo tiempo. Al implementar Dual Stack en los routers y dispositivos de red de ambas intranets, los usuarios podrían acceder al servidor web IPv6 utilizando sus direcciones IPv6.
 
+**Tunelización o tunneling:** Si la implementación de Dual Stack no es posible, se podría utilizar la tunelización para enviar los paquetes IPv6 a través de la red IPv4. Una posible opción es configurar un túnel IPv6 sobre IPv4 en el enrutador DMZ, lo que permitiría el envío y recepción de paquetes IPv6 desde el servidor web a través de la red IPv4.
+
+**Proxy:** También se podría instalar un proxy IPv6 en la DMZ, el cual actuaría como intermediario entre el servidor web IPv6 y los usuarios de las intranets de Bogotá y Madrid. El proxy convertiría las solicitudes IPv6 para el servidor web en solicitudes IPv4 y, a su vez, convertiría las respuestas IPv4 del servidor web en IPv6 para enviarlas a los usuarios en las intranets.
+
 # **_DESAFIO_**
 
 En este laboratorio se fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, los temas vistos el corte pasado de este semestre y los temas vistos en este corte, también fue necesario retomar e investigar sobre IPv6, métodos de migración y sobre los protocolos dinámicos OSPF y EIGRP, pero en lo que más tiempo nos tomó al momento de realizar este laboratorio fue construir una red empresarial basada en IPv4 e IPv6 utilizando subnetting. 
