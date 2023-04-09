@@ -42,6 +42,16 @@ Fue imprescindible realizar la configuración básica de todos los componentes m
 
 ### **_¿Qué  método(s)de  asignación  se  debe(n)  configurar?¿En  qué  terminales  se  deben  configurar  los servicios requeridos?_**
 
+La configuración de los siguientes métodos de asignación permitirá la asignación eficiente del esquema de direccionamiento.
+
+DHCPv6: Este protocolo permite la asignación de direcciones IPv6 de forma automatizada y centralizada. Si un dispositivo o terminal de red necesita una asignación dinámica de direcciones IPv6, se recomienda su implementación.
+
+SLAAC: Este método permite que los dispositivos de red y los puntos finales generen sus propias direcciones IPv6 utilizando la información de configuración de la red. Se recomienda para hardware de red y terminales que no requieran direcciones IPv6 dinámicas.
+
+Asignación manual: En este enfoque, el hardware de la red y los terminales reciben direcciones IPv6 a mano. Se recomienda para terminales y equipos de red que necesiten direcciones IPv6 estáticas.
+
+En dispositivos de red como enrutadores y conmutadores, así como servidores que ofrecen servicios de red como DHCPv6, se deben configurar los servicios necesarios para configurar estos métodos de asignación. Además, los métodos de asignación apropiados deben configurarse en todos los puntos finales que necesitan una dirección IPv6.
+
 
 
 ### **_¿Dónde se deben ubicar los ACLs?_**
